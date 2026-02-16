@@ -1,0 +1,35 @@
+# FastAPI and server
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+
+# Database
+sqlalchemy==2.0.36
+psycopg2-binary==2.9.10
+asyncpg==0.30.0  # For async PostgreSQL connections
+greenlet>=3.0.0  # Required for SQLAlchemy async operations
+alembic==1.13.2
+
+# Security
+cryptography>=43.0.0  # For Fernet encryption in AuthService
+python-jose[cryptography]==3.3.0
+python-dotenv==1.0.1
+passlib[bcrypt]==1.7.4  # For bcrypt password hashing
+bcrypt>=4.0.0,<5.0.0  # Explicit bcrypt version for compatibility
+
+# Validation
+pydantic==2.9.2
+pydantic-settings==2.5.2
+email-validator==2.2.0
+
+# Utilities
+python-dateutil==2.9.0.post0
+openpyxl==3.1.2  # For Excel file processing
+reportlab==4.2.0  # For PDF generation
+python-docx==1.2.0  # For Word document generation
+
+# Optimization
+ortools==9.10.4067  # Google OR-Tools CP-SAT solver for schedule optimization
+
+# Email
+aiosmtplib==3.0.1  # Async SMTP support (optional, for async email sending)
